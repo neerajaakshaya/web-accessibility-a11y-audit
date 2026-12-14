@@ -1,0 +1,6 @@
+{
+  "name": "AccessCheck – Web Accessibility Audit Platform",
+  "description": "Interactive WCAG 2.2 web accessibility audit platform featuring a live color contrast checker, keyboard navigation playground, WAI-ARIA pattern demos, and audit checklist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
